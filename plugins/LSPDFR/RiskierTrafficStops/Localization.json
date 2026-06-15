@@ -1,0 +1,31 @@
+﻿{
+  "MenuTitle": "RTS Konfigurationer",
+  "SetChanceMenuItem": "Chance",
+  "ChanceSettingMenuItem": "Chance Setting",
+  "GoasMenuItem": "Gaa ud og skyd",
+  "YicMenuItem": "Raab i bilen",
+  "YellMenuItem": "Raab",
+  "RiyMenuItem": "Smadre ind i dig",
+  "FleeMenuItem": "Flygt",
+  "RevMenuItem": "Rev Engine",
+  "SafMenuItem": "Shoot And Flee",
+  "SpitMenuItem": "Spytter",
+  "SaveToIniMenuItem": "Gem til INI",
+  "GoRoMenuItem": "Gaa ud RO",
+  
+  "MenuDesc": "Konfigurer Mere risikable trafikstops",
+  "SetChanceMenuItemDescription": "Chancen for en begivenhed sker",
+  "ChanceSettingMenuItemDescription": "Bestemmer, hvordan tilfaeldighedsvaerdien beregnes. Se INI for mere info.",
+  "GoasMenuItemDescription": "Aktiver eller Deaktiver denne begivenhed",
+  "YicMenuItemDescription": "Aktiver eller Deaktiver denne begivenhed",
+  "YellMenuItemDescription": "Aktiver eller Deaktiver denne begivenhed",
+  "RiyMenuItemDescription": "Aktiver eller Deaktiver denne begivenhed",
+  "FleeMenuItemDescription": "Aktiver eller Deaktiver denne begivenhed",
+  "RevMenuItemDescription": "Aktiver eller Deaktiver denne begivenhed",
+  "SafMenuItemDescription": "Aktiver eller Deaktiver denne begivenhed",
+  "SpitMenuItemDescription": "Aktiver eller Deaktiver denne begivenhed",
+  "GoRoMenuItemDescription": "Aktiver eller Deaktiver denne begivenhed (RO = Random Outcome)",
+  "SaveToIniMenuItemDescription": "Gemmer de aktuelle indstillinger i INI-filen og indlaeser INI-filen igen",
+  
+  "YellingNotiText": "at faa den mistaenkte til at saette sig ind i sin bil igen"
+}
